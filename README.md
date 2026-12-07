@@ -4,6 +4,8 @@
 Centre for Internet of Things (CIoT), MITS Gwalior · Faculty mentor: **Dr. Abhishek Sharma**
 For B.Tech. II year students · Prerequisites: basic Python; basic electrical quantities (voltage, current, power and energy)
 
+> 🚀 **New to GitHub or Python? Start with the step-by-step [Setup Guide](SETUP_GUIDE.md).** It shows how to download the course, install Python, or work entirely in Google Colab.
+
 ---
 
 ## What you will learn
@@ -19,15 +21,15 @@ By the end of the ten days you will be able to:
 
 | Day | Date | Topic | Notebook | Hands-on outcome |
 |---|---|---|---|---|
-| 1 | Mon 07 Dec | Python data stack for power-system analytics; types and sources of grid data | `notebooks/Day01_Python_Data_Stack.ipynb` | Load and explore a grid demand dataset; daily, weekly and seasonal load curves |
-| 2 | Tue 08 Dec | Exploratory data analysis of smart-meter data | `notebooks/Day02_Smart_Meter_EDA.ipynb` | Cleaning pipeline; load duration curve, peak demand, load factor, diversity factor; heat maps |
-| 3 | Wed 09 Dec | Network analytics with pandapower (IEEE 14- and 30-bus) | `notebooks/Day03_Network_Analytics_pandapower.ipynb` | Voltage profile, line loading and losses analysed in pandas; weak buses and heavily loaded lines ranked |
-| 4 | Thu 10 Dec | Scenario and contingency analytics | `notebooks/Day04_Scenario_Contingency_Analytics.ipynb` | Hundreds of load-growth and N-1 runs collected into DataFrames; violation statistics and severity ranking |
-| 5 | Fri 11 Dec | Time-series analysis of load | `notebooks/Day05_Load_Time_Series_Analysis.ipynb` | Decomposition, autocorrelation, feature engineering; naive and linear-regression baselines; MAE, RMSE, MAPE |
-| 6 | Mon 14 Dec | Machine learning for load forecasting | `notebooks/Day06_ML_Load_Forecasting.ipynb` | Random forest and gradient boosting; time-series CV and tuning; error analysis by hour and day type |
-| 7 | Tue 15 Dec | Consumer analytics: segmentation and anomaly detection | `notebooks/Day07_Consumer_Segmentation_Anomaly.ipynb` | k-means segmentation of daily profiles; anomaly flagging with isolation forest |
-| 8 | Wed 16 Dec | Renewable generation analytics | `notebooks/Day08_Renewable_Generation_Analytics.ipynb` | PV generation with pvlib; CUF, variability, ramps; duck curve; time-series power flow with rooftop PV |
-| 9 | Thu 17 Dec | Mini-project in teams | `notebooks/Day09_Mini_Project.ipynb` + `dashboard/app.py` | End-to-end pipeline, Streamlit dashboard, report and slides |
+| 1 | Mon 07 Dec | Python data stack for power-system analytics; types and sources of grid data | `notebooks/Day01_Python_Data_Stack.ipynb` · [▶ Colab](https://colab.research.google.com/github/abhisheksharmakv/smart-grid-analytics-sip2026/blob/main/notebooks/Day01_Python_Data_Stack.ipynb) | Load and explore a grid demand dataset; daily, weekly and seasonal load curves |
+| 2 | Tue 08 Dec | Exploratory data analysis of smart-meter data | `notebooks/Day02_Smart_Meter_EDA.ipynb` · [▶ Colab](https://colab.research.google.com/github/abhisheksharmakv/smart-grid-analytics-sip2026/blob/main/notebooks/Day02_Smart_Meter_EDA.ipynb) | Cleaning pipeline; load duration curve, peak demand, load factor, diversity factor; heat maps |
+| 3 | Wed 09 Dec | Network analytics with pandapower (IEEE 14- and 30-bus) | `notebooks/Day03_Network_Analytics_pandapower.ipynb` · [▶ Colab](https://colab.research.google.com/github/abhisheksharmakv/smart-grid-analytics-sip2026/blob/main/notebooks/Day03_Network_Analytics_pandapower.ipynb) | Voltage profile, line loading and losses analysed in pandas; weak buses and heavily loaded lines ranked |
+| 4 | Thu 10 Dec | Scenario and contingency analytics | `notebooks/Day04_Scenario_Contingency_Analytics.ipynb` · [▶ Colab](https://colab.research.google.com/github/abhisheksharmakv/smart-grid-analytics-sip2026/blob/main/notebooks/Day04_Scenario_Contingency_Analytics.ipynb) | Hundreds of load-growth and N-1 runs collected into DataFrames; violation statistics and severity ranking |
+| 5 | Fri 11 Dec | Time-series analysis of load | `notebooks/Day05_Load_Time_Series_Analysis.ipynb` · [▶ Colab](https://colab.research.google.com/github/abhisheksharmakv/smart-grid-analytics-sip2026/blob/main/notebooks/Day05_Load_Time_Series_Analysis.ipynb) | Decomposition, autocorrelation, feature engineering; naive and linear-regression baselines; MAE, RMSE, MAPE |
+| 6 | Mon 14 Dec | Machine learning for load forecasting | `notebooks/Day06_ML_Load_Forecasting.ipynb` · [▶ Colab](https://colab.research.google.com/github/abhisheksharmakv/smart-grid-analytics-sip2026/blob/main/notebooks/Day06_ML_Load_Forecasting.ipynb) | Random forest and gradient boosting; time-series CV and tuning; error analysis by hour and day type |
+| 7 | Tue 15 Dec | Consumer analytics: segmentation and anomaly detection | `notebooks/Day07_Consumer_Segmentation_Anomaly.ipynb` · [▶ Colab](https://colab.research.google.com/github/abhisheksharmakv/smart-grid-analytics-sip2026/blob/main/notebooks/Day07_Consumer_Segmentation_Anomaly.ipynb) | k-means segmentation of daily profiles; anomaly flagging with isolation forest |
+| 8 | Wed 16 Dec | Renewable generation analytics | `notebooks/Day08_Renewable_Generation_Analytics.ipynb` · [▶ Colab](https://colab.research.google.com/github/abhisheksharmakv/smart-grid-analytics-sip2026/blob/main/notebooks/Day08_Renewable_Generation_Analytics.ipynb) | PV generation with pvlib; CUF, variability, ramps; duck curve; time-series power flow with rooftop PV |
+| 9 | Thu 17 Dec | Mini-project in teams | `notebooks/Day09_Mini_Project.ipynb` · [▶ Colab](https://colab.research.google.com/github/abhisheksharmakv/smart-grid-analytics-sip2026/blob/main/notebooks/Day09_Mini_Project.ipynb) + `dashboard/app.py` | End-to-end pipeline, Streamlit dashboard, report and slides |
 | 10 | Fri 18 Dec | Evaluation and exhibition | `project/Day10_Evaluation_and_Exhibition.md` | Presentations, exhibition, viva |
 
 **Every day's notebook has the same structure:** learning outcomes and plan → lecture notes in the text cells → guided hands-on code → ✏️ exercises with hidden solutions → "Check your understanding" quiz → a 5-line daily log.
@@ -37,6 +39,7 @@ By the end of the ten days you will be able to:
 ```
 smart-grid-analytics-sip2026/
 ├── README.md                  ← this overview
+├── SETUP_GUIDE.md             ← step-by-step setup for beginners (start here)
 ├── Student_Handbook_Smart_Grid_Analytics.pdf / .docx  ← printable student handbook
 ├── requirements.txt           ← Python libraries
 ├── check_setup.py             ← run once before Day 1
@@ -46,47 +49,25 @@ smart-grid-analytics-sip2026/
 └── project/                   ← mini-project report template, Day 10 rubric and exhibition plan
 ```
 
-## Get your own copy
+## Get started
 **Course repository:** https://github.com/abhisheksharmakv/smart-grid-analytics-sip2026
 
-Every student works on **their own copy** of this repository. Choose one way:
+📘 **Full step-by-step instructions for beginners: [SETUP_GUIDE.md](SETUP_GUIDE.md)**
 
-- **Download ZIP (simplest):** on the repository page click the green **Code** button → **Download ZIP**, then unzip it on your PC.
-- **git clone** (if you have Git installed):
-  ```bash
-  git clone https://github.com/abhisheksharmakv/smart-grid-analytics-sip2026.git
-  ```
-- **Fork (to keep your work on GitHub):** click **Fork** at the top right of the repository page to make your own copy under your GitHub account, then clone *your fork*. Commit and push your notebooks as you work — this is also a good way to submit your mini-project.
-
-> Please don't open pull requests against the course repository with your exercise answers; keep them in your own copy or fork.
-
-## Getting started
-
-### Option A — lab PC or your own laptop (recommended; needed for the Day 9 dashboard)
-1. Install Python 3.9 or newer (for example from python.org or the Anaconda distribution).
-2. Open a terminal in the course folder (the one containing this README) and install the libraries:
+**Quick version — laptop or lab PC (recommended; needed for the Day 9 dashboard):**
+1. Click the green **Code** button → **Download ZIP**, and **extract** it.
+2. Install [Anaconda](https://www.anaconda.com/download) (Python + Jupyter).
+3. Open *Anaconda Prompt* (Windows) or *Terminal* (Mac), `cd` into the extracted folder and run:
    ```bash
-   pip install -r requirements.txt
-   ```
-3. Check that everything works:
-   ```bash
+   python -m pip install -r requirements.txt
    python check_setup.py
-   ```
-4. Start Jupyter and open `notebooks/Day01_Python_Data_Stack.ipynb`:
-   ```bash
    jupyter notebook
    ```
+4. Open `notebooks/Day01_Python_Data_Stack.ipynb`.
 
-### Option B — Google Colab (no installation)
-**Way 1 — Google Drive:** download the ZIP, unzip it, upload the whole folder to **My Drive**, then open a notebook from its `notebooks/` folder with Google Colab. Run the first code cell: it mounts Google Drive and finds the data.
+**Quick version — Google Colab (no installation):** click a **▶ Colab** link in the day-wise plan above, then immediately use **File → Save a copy in Drive** and work in the copy. The first cell downloads the course data automatically.
 
-**Way 2 — clone inside Colab:** open a new Colab notebook and run
-```python
-!git clone https://github.com/abhisheksharmakv/smart-grid-analytics-sip2026.git
-```
-then open the notebooks from the cloned folder (*File → Open notebook* or the folder icon on the left). Files cloned this way are **deleted when the Colab session ends** — download your notebook (*File → Download*) or save a copy to Drive before you close it.
-
-In both cases the first cell of every notebook finds the `data/` folder automatically and installs pandapower/pvlib on the days they are needed. The Day 9 Streamlit dashboard should be run on a PC (Option A).
+Every student works on **their own copy**. Already know Git? `git clone https://github.com/abhisheksharmakv/smart-grid-analytics-sip2026.git`, or **Fork** the repository to keep your work on GitHub. Please don't open pull requests with your exercise answers.
 
 ## Datasets
 
